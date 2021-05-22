@@ -1,0 +1,2 @@
+FROM ghcr.io/limgmk/rand-message:latest
+ to the rand-message wiki!
